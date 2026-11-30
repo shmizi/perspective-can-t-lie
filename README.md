@@ -201,3 +201,10 @@ are credited in `results/commons_montage_credited.txt`.
 The code is released under the MIT License (see `LICENSE`). The image data in the release zips
 is not covered by it: Commons photos keep their own licences as listed in `metadata.jsonl`, and
 York Urban is subject to its authors' terms.
+
+## Contributors
+
+1. Shmizi
+2. R1zE-Hackz
+3. Anksax
+4. Eesha
